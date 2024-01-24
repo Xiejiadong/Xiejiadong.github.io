@@ -90,3 +90,42 @@
     }
   }
 }
+
+.footer-visitor-map {
+  text-align: center;
+  margin-top: 0.5em;
+  margin-bottom: 0.35em;
+  overflow: hidden;
+}
+
+.footer-visitor-map-inner {
+  display: inline-block;
+  transform: scale(0.65);
+  transform-origin: top center;
+  margin-bottom: -70px;
+}
+
+.footer-visitor-map iframe,
+.footer-visitor-map img,
+.footer-visitor-map canvas {
+  display: inline-block;
+  max-width: 100%;
+}
+
+.footer-visitor-history {
+  text-align: left;
+  font-size: 0.8em;
+  margin-top: 0.35em;
+  margin-bottom: 0.35em;
+}
+
+.footer-visitor-history a {
+  color: inherit;
+  text-decoration: none;
+  opacity: 0.75;
+}
+
+.footer-visitor-history a:hover {
+  text-decoration: underline;
+  opacity: 1;
+}

@@ -7,9 +7,9 @@ redirect_from:
   - /competition
 ---
 
-Jiadong Xie joined the International Collegiate Programming Contest (ICPC) and China Collegiate Programming Contest (CCPC) during his undergraduate degree (2018 - 2022). He was also the captain of ECNU XCPC(ICPC/CCPC) Training Team (Jul. 2019 - Jul. 2022), helping for organizing daily training, teaching and selection.
+I joined the International Collegiate Programming Contest (ICPC) and China Collegiate Programming Contest (CCPC) during my undergraduate degree (2018 - 2022). I was the captain of the ECNU XCPC (ICPC/CCPC) Training Team (Jul. 2019 - Jul. 2022), helping to organize daily training, teach, and conduct selection.
 
-Jiadong Xie is the finalist of **ICPC World Final 2020** and **ICPC World Final 2021**.
+I am a finalist in the **ICPC World Final 2020** and the **ICPC World Final 2021**.
 
 [Competitive Programming Hall Of Fame](https://cphof.org/profile/codeforces:Xiejiadong), [MEET THE TEAMS OF 2020](https://zh-cn.facebook.com/ICPCNews/posts/2959235054116140/).
 
@@ -34,7 +34,7 @@ Awards
 
 1. **Gold Medal**, The 2019 ICPC Asia East Continent Final Contest. **Rank 19/394**.
 2. **Gold Medal**(Star Team), The 2019 ICPC Asia Shanghai Regional Contest. **Rank 8/284**.
-3. **Gold Medal**, The 2019 ICPC Asia Xuzhou Regional Contest. **Rank 35/336**.
+3. **Gold Medal**, The 2019 ICPC Asia Xuzhou Regional Contest. **Rank 8/301**.
 4. **Gold Medal**, The 2019 ICPC Asia Yinchuan Regional Contest. **Rank 4/393**.
 5. **Gold Medal**, The 2019 ICPC China Nanchang Invitational Programming Contest. **Rank 7/361**.
 6. **Gold Medal**, The 2019 ICPC China Xi'an Invitational Programming Contest. **Rank 5/362**.
@@ -64,5 +64,5 @@ Writer (Judger) of Contests
 
 Teams
 ======
-1. **Jiadong Xie**, Yunxiang Zhao, Tong Zhu. 2019-2022. NULL. [Team Wiki](https://acm.ecnu.edu.cn/wiki/index.php?title=NULL_(2019)). [Team Template](https://github.com/Xiejiadong/Template).
+1. **Jiadong Xie**, Yunxiang Zhao, Tong Zhu. 2019-2022. NULL. [Team Template](https://github.com/Xiejiadong/Template). [Memoirs [Chinese]](https://zhuanlan.zhihu.com/p/583050391). [Team Wiki](https://acm.ecnu.edu.cn/wiki/index.php?title=NULL_(2019)).
 2. Xuliang Zhu, Mengyun Chen, **Jiadong Xie**. 2018. One,Two,Three,AK. [Team Wiki](https://acm.ecnu.edu.cn/wiki/index.php?title=One,Two,Three,AK_(2018)).

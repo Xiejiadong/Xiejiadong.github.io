@@ -8,45 +8,53 @@ redirect_from:
   - /about.html
 ---
 
-Jiadong XIE is currently a Ph.D. Student at the Department of Systems Engineering and Engineering Management, The Chinese University of Hong Kong (CUHK), supervised by [Prof. Jeffrey Xu YU](https://www.se.cuhk.edu.hk/people/academic-staff/prof-yu-xu-jeffrey/).
-Previously, he received his B.Eng. degree from East China Normal University in 2022.
+I am currently a Ph.D. Candidate at the Department of Systems Engineering and Engineering Management, The Chinese University of Hong Kong (CUHK), supervised by [Prof. Jeffrey Xu YU](https://www.se.cuhk.edu.hk/people/academic-staff/prof-yu-xu-jeffrey/) and [Prof. Hong CHENG](https://www.se.cuhk.edu.hk/people/academic-staff/prof-cheng-hong/).
+Previously, I received my B.Eng. degree from East China Normal University in 2022, where I did my undergraduate thesis under the supervision of [Prof. Xuemin LIN](https://xueminlin.github.io/).
 
-His research interests lie in big data analytics, especially for the vector data and graph/network.
+My research interests lie in **data management and query processing**, particularly **vector databases and large-scale graphs**. My work spans two broad directions:
+
+- **Vector Database Query Processing.** I study both fundamental similarity search and more expressive query workloads in vector databases:
+  - **Nearest Neighbor Search and Indexing.** Graph-based index and search with theoretical guarantee ([TODS'25](/publications/#pub-tods25-graphknn)), efficient proximity graph construction ([PVLDB'25](/publications/#pub-pvldb25-construction), [VLDBJ'26](/publications/#pub-vldbj26-construction)), cross-modal vector search ([PVLDB'27](/publications/#pub-pvldb27-crossmodal)), role-based access control ([KDD'27](/publications/#pub-kdd27-role)), and privacy-preserving similarity search ([ICDE'25](/publications/#pub-icde25-privacy)).
+  - **Expressive Vector Queries.** Predicate- and range-filtered nearest neighbor search ([SIGMOD'26](/publications/#pub-sigmod26-predicates), [KDD'26](/publications/#pub-kdd26-range)), multi-vector search ([TheWebConf'26](/publications/#pub-www26-multivector)), similarity joins ([SIGMOD'25](/publications/#pub-sigmod25-join)), and integrated vector-relational query processing ([OSDI'23](/publications/#pub-osdi23-vbase)).
+- **Graph Algorithms and Systems.** I design efficient algorithms for influence maximization and minimization ([ICDE'23](/publications/#pub-icde23-misinformation), [PVLDB'24](/publications/#pub-pvldb24-influence), [JOC'25](/publications/#pub-joc25-influence)), network structural stability and resilience ([KDD'23](/publications/#pub-kdd23-stability), [TheWebConf'24](/publications/#pub-www24-resilience)), cycle discovery ([VLDBJ'26](/publications/#pub-vldbj26-cycles)), and graph-aware optimization of sparse matrix multiplication on GPUs ([EuroSys'25](/publications/#pub-eurosys25-groot)).
 
 
-Publications
+Academic Services
 ======
-**$^\star$ indicates corresponding author.**
-**$^\S$ indicates equal contribution.**
+- **Conference** Program Committee Member / Reviewer
+  - 2027: KDD, TheWebConf, ICML, WSDM, DASFAA.
+  - 2026: KDD (🏆 [Best Reviewers](https://kdd2026.kdd.org/kdd-best-reviewers/#research)), TheWebConf, NeurIPS, ICDM, CIKM, IEEE Big Data, WAICA.
+  - 2025: TheWebConf, NeurIPS, ICDM, CIKM, IEEE Big Data.
+  - 2024: VLDB (Emergency Reviewer), TheWebConf, CIKM, IEEE Big Data.
+  - 2023: CIKM.
+- Invited **Journal** Reviewer
+  - ACM Transactions on Database Systems (TODS).
+  - IEEE Transactions on Parallel and Distributed Systems (TPDS).
+  - IEEE Transactions on Knowledge and Data Engineering (TKDE).
+  - IEEE Transactions on Networking (TON).
+  - ACM Transactions on Knowledge Discovery from Data (TKDD).
+  - Data Mining and Knowledge Discovery (DMKD). 
+  - Discover Computing.
 
-1. **Jiadong Xie**, Zehua Chen, Deming Chu, Fan Zhang, Xuemin Lin, Zhihong Tian. **Influence Maximization via Vertex Countering**, *Accepted by VLDB*, 2024.
-2. Siyi Teng$^\S$, **Jiadong Xie$^\S$**, Fan Zhang, Can Lu, Juntao Fang, Kai Wang. **Optimizing Network Resilience via Vertex Anchoring**, *Accepted by The Web Conference*, 2024.
-3. **Jiadong Xie**, Fan Zhang, Kai Wang, Xuemin Lin, Wenjie Zhang. **Minimizing the Influence of Misinformation via Vertex Blocking**, *ICDE*, pages 789-801, 2023. [PDF](/files/paper/%5Bicde23%5DInfluence%20Minimization.pdf).
-4. Qianxi Zhang, Shuotao Xu, Qi Chen, Guoxin Sui, **Jiadong Xie**, Zhizhen Cai, Yaoqi Chen, Yinxuan He, Yuqing Yang, Fan Yang, Mao Yang, Lidong Zhou. **VBASE: Unifying Online Vector Similarity Search and Relational Queries via Relaxed Monotonicity**, *OSDI*, pages 377-395, 2023. [PDF](/files/paper/%5Bosdi23%5Dmulti-topk.pdf), [Code](https://github.com/Catoverflow/VBASE-artifacts).
-5. Fan Zhang, Qingyuan Linghu, **Jiadong Xie**, Kai Wang, Xuemin Lin, Wenjie Zhang. **Quantifying Node Importance over Network Structural Stability**, *KDD*, pages 3217–3228, 2023. [PDF](/files/paper/%5Bkdd23%5Dnode-importance.pdf), [Code](https://github.com/Xiejiadong/Quantifying-Node-Importance-over-Network-Structural-Stability).
-6. Siyi Teng, **Jiadong Xie$^\star$**, Mingkai Zhang, Kai Wang, Fan Zhang. **IMinimize: A System for Negative Influence Minimization via Vertex Blocking**, *CIKM*, pages 5101-5105, 2023. [PDF](/files/paper/%5Bcikm23%5DIMinimize--demo.pdf), [Code](https://github.com/Tsyxxxka/IMinimize).
-7. Fan Zhang, **Jiadong Xie**, Kai Wang, Shiyu Yang, Yu Jiang. **Discovering Key Users for Defending Network Structural Stability**, *World Wide Web*, pages 679-701, 2022. [PDF](/files/paper/%5Bwwwj22%5Dcollapse%20coreness.pdf).
-8. **Jiadong Xie**. **Hindering Influence Diffusion of Community**, *SIGMOD Conference*, pages 2518-2520, 2022. [PDF](/files/paper/%5Bsigmod22%5DHindering%20Influence%20Diffusion%20of%20Community.pdf), [Poster](/files/attachments/Jiadong_Xie_Poster.pdf), [Video](/files/attachments/Jiadong_Xie_pre_video.mp4).
+
+Talks
+======
+* **Advances of Query Processing in Vector Databases** @ VLDB 2026, Boston, USA, Sep. 2026.
+* **Proximity Graphs for Approximate Nearest Neighbor Search** @ Guangzhou University, Guangzhou, China, Mar. 2025.
 
 
 Teaching
 ======
 
 - **Teaching Assistant**
-  - Fundamentals in Information Systems @ SEEM3550, CUHK, 2024 Spring.
-  - Advanced Database Technologies @ FTEC4001, CUHK, 2023 Fall.
+  - *TA Coordinator*, Fundamentals in Information Systems @ SEEM3550, CUHK, 2026 Spring.
+  - Open Systems and Electronic Commerce @ SEEM5770A/ECLT5840A, CUHK, 2025 Fall.
+  - Fundamentals in Information Systems @ SEEM3550B, CUHK, 2024, 2025 Spring.
+  - Advanced Database Technologies @ FTEC4001, CUHK, 2023, 2024 Fall.
   - Practice of Programming @ COMS0031131043, ECNU, 2022 Spring.
 - **Instructor** of Youth Algorithm Training Team @ Shanghai Computer Trade Association (SCTA), 2021 Fall.
 - **Captain** of ECNU XCPC(ICPC/CCPC) Training Team @ ECNU, Jul. 2019 - Jul. 2022, [More](/competition/).
-
-
-Academic Services
-======
-- Program Committee Member
-  - CIKM 2023, WWW 2024.
-- External Reviewer
-  - VLDB, WWW, KDD.
-
+- **Invited Lecturer** of Leetcode *Dynamic Programming* Series Course. [DP Basics](https://leetcode.cn/leetbook/detail/lc-class-dynamic-programming-basic/), [Knapsack Problems](https://leetcode.cn/leetbook/detail/lc-class-knapsack-problem/).
 
 Experience
 ======
@@ -55,10 +63,10 @@ Experience
 
 Selected Awards
 ======
+- CUHK Vice-Chancellor’s PhD Scholarship @ CUHK, 2023, 2024, 2025.
 - Undergraduate Student Research Competition Second Place @ [SIGMOD](/files/awards/Sigmod2022-certificate.pdf), 2022.
 - Outstanding Undergraduate Thesis @ ECNU, 2022.
 - Outstanding Graduate of Shanghai @ Shanghai, 2022.
 - The President's Scholarship @ ECNU, 2021.
 - Honors in The ICPC World Finals Contest @ [ICPC](/files/awards/2020-Invitational-PLACE.pdf), 2021.
-- Gold Medals in ICPC&CCPC @ 2018-2022, [More](/competition/).
-- First Prize of National Olympiad in Informatics in Provinces (NOIP) @ Zhejiang, 2016/2017.
+- Gold Medals in ICPC&CCPC @ 2018-2022, [More details](/competition/).

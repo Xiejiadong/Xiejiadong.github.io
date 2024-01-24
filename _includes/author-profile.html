@@ -49,9 +49,6 @@
       {% if author.google_plus %}
         <li><a href="https://plus.google.com/+{{ author.google_plus }}"><i class="fab fa-fw fa-google-plus" aria-hidden="true"></i> Google+</a></li>
       {% endif %}
-      {% if author.linkedin %}
-        <li><a href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> LinkedIn</a></li>
-      {% endif %}
       {% if author.xing %}
         <li><a href="https://www.xing.com/profile/{{ author.xing }}"><i class="fab fa-fw fa-xing-square" aria-hidden="true"></i> XING</a></li>
       {% endif %}
@@ -97,6 +94,9 @@
       {% if author.weibo %}
         <li><a href="https://www.weibo.com/{{ author.weibo }}"><i class="fab fa-fw fa-weibo" aria-hidden="true"></i> Weibo</a></li>
       {% endif %}
+      {% if author.zhihu %}
+        <li><a href="{{ author.zhihu }}"><i class="fab fa-fw fa-zhihu" aria-hidden="true"></i> Zhihu</a></li>
+      {% endif %}
       {% if author.flickr %}
         <li><a href="https://www.flickr.com/{{ author.flickr }}"><i class="fab fa-fw fa-flickr" aria-hidden="true"></i> Flickr</a></li>
       {% endif %}
@@ -118,9 +118,36 @@
       {% if author.impactstory %}
         <li><a href="{{ author.impactstory }}"><i class="ai ai-impactstory ai-fw"></i> Impactstory</a></li>
       {% endif %}
+      {% if author.linkedin %}
+        <li><a href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> LinkedIn</a></li>
+      {% endif %}
       {% if author.wikipedia %}
         <li><a href="https://en.wikipedia.org/wiki/User:{{ author.wikipedia }}"><i class="fab fa-fw fa-wikipedia-w" aria-hidden="true"></i> Wikipedia</a></li>
 {% endif %}
     </ul>
   </div>
+
+  <div class="author-visitor-map">
+
+    <div class="author-visitor-map-title">Visitor Map</div>
+
+    <a href="https://mapmyvisitors.com/web/1c4c1"
+       title="Visit tracker"
+       target="_blank"
+       rel="noopener noreferrer nofollow">
+       <img
+       src="https://mapmyvisitors.com/map.png?d=0fLFhVUo_NwdYn7Bxkf3b5mVEK5UCitEC2XJY1eqdro&cl=ffffff&w=a&t=n"
+       alt="Visitor map"
+       loading="lazy">
+    </a>
+
+    <!-- <div class="author-visitor-history">
+      <a href="https://extremetracking.com/free?login=xiejd"
+         target="_blank"
+         rel="noopener noreferrer nofollow">
+        Historical visitor records
+      </a>
+    </div> -->
+  </div>
+
 </div>
