@@ -292,9 +292,9 @@ author_profile: true
   <div class="pub-item">
     <div class="pub-title" id="pub-vldbj26-construction">
       <strong>[VLDBJ'26]</strong> Fast Proximity Graph Index Construction for Approximate Nearest Neighbor Search
-      <!-- <span class="pub-links">
-        <a href="https://link.springer.com/article/10.1007/s00778-026-00994-4" title="PDF"><i class="fas fa-fw fa-file-pdf zoom" aria-hidden="true"></i></a>
-      </span> -->
+      <span class="pub-links">
+         <a href="/files/paper/[vldbj26]pg-construct.pdf" title="PDF"><i class="fas fa-fw fa-file-pdf zoom" aria-hidden="true"></i></a>
+      </span>
     </div>
     <div class="pub-authors">
       <span class="me">Jiadong Xie</span>, Yingfan Liu, Shuo Yang, Jeffrey Xu Yu, Xiyue Gao, Qianru Wang, Yanguo Peng, Jiangtao Cui
