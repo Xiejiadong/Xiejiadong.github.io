@@ -33,8 +33,8 @@ Awards
 *2019-2020*
 
 1. **Gold Medal**, The 2019 ICPC Asia East Continent Final Contest. **Rank 19/394**.
-2. **Gold Medal**(Star Team), The 2019 ICPC Asia Shanghai Regional Contest. **Rank 8/284**.
-3. **Gold Medal**, The 2019 ICPC Asia Xuzhou Regional Contest. **Rank 8/301**.
+2. **Gold Medal**(Star Team), The 2019 ICPC Asia Shanghai Regional Contest. **Rank 35/336**.
+3. **Gold Medal**, The 2019 ICPC Asia Xuzhou Regional Contest. **Rank 8/284**.
 4. **Gold Medal**, The 2019 ICPC Asia Yinchuan Regional Contest. **Rank 4/393**.
 5. **Gold Medal**, The 2019 ICPC China Nanchang Invitational Programming Contest. **Rank 7/302**.
 6. **Gold Medal**, The 2019 ICPC China Xi'an Invitational Programming Contest. **Rank 5/362**.
