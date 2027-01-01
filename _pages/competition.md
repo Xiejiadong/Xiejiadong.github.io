@@ -26,7 +26,7 @@ Awards
 1. **Honors**, ICPC 44th World Finals Moscow Invitational Contest. **Rank 29**.
 2. **Gold Medal**, The 2020 ICPC Asia East Continent Final Contest. **Rank 5/394**.
 3. **Gold Medal**, The 2020 CCPC Qinghuangdao Regional Contest. **Rank 9/243**.
-4. **Gold Medal**, The 2020 CCPC Mianyang Regional Contest. **Rank 14/309**.
+4. **Gold Medal**, The 2020 CCPC Mianyang Regional Contest. **Rank 14/269**.
 5. **Silver Medal**, The 2020 ICPC Asia Nanjing Regional Contest.
 6. **Silver Medal**, The 2020 ICPC China Beijing XiaoMi Invitational Programming Contest.
 
@@ -36,7 +36,7 @@ Awards
 2. **Gold Medal**(Star Team), The 2019 ICPC Asia Shanghai Regional Contest. **Rank 8/284**.
 3. **Gold Medal**, The 2019 ICPC Asia Xuzhou Regional Contest. **Rank 8/301**.
 4. **Gold Medal**, The 2019 ICPC Asia Yinchuan Regional Contest. **Rank 4/393**.
-5. **Gold Medal**, The 2019 ICPC China Nanchang Invitational Programming Contest. **Rank 7/361**.
+5. **Gold Medal**, The 2019 ICPC China Nanchang Invitational Programming Contest. **Rank 7/302**.
 6. **Gold Medal**, The 2019 ICPC China Xi'an Invitational Programming Contest. **Rank 5/362**.
 7. **Silver Medal**, The 2019 CCPC Final Contest. **Rank 15/115**.
 8. **Gold Medal**, The 2019 CCPC Harbin Regional Contest. **Rank 15/239**.
